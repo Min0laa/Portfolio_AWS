@@ -155,6 +155,7 @@
       <span class="tag">Mistral</span>
       <span class="tag">MCP Protocol</span>
       <span class="tag">C/C++</span>
+      <span class="tag">Kubernetes</span>
       <span class="tag">Docker</span>
       <span class="tag">AWS Bedrock</span>
       <span class="tag">RAG Systems</span>
@@ -173,6 +174,10 @@
           technology, whitepaper or language at me, and I will understand and build with it rapidly.</p>
       </div>
       <div class="info-item">
+        <div class="info-title" data-i18n="phil.robot.title">Robotics, Evenings and Weekends</div>
+        <p class="info-desc" data-i18n="phil.robot.desc">After a year of LLMs I wanted to touch the physical world. So I started small: Arduino in simulation, then real motors, then MuJoCo. A LeRobot SO-101 arm is next on my desk. What fascinates me is the gap between a model that reasons and a robot that actually moves. Closing it is what I want to do for the next ten years.</p>
+      </div>
+      <div class="info-item">
         <div class="info-title" data-i18n="phil.euro.title">European Tech Sovereignty</div>
         <p class="info-desc" data-i18n="phil.euro.desc">Deeply committed to the European AI ecosystem. I believe we have
           the talent to compete globally, and I want to be on the front lines building our sovereign infrastructure.</p>
@@ -187,6 +192,14 @@
     <h3 data-i18n="parc.exp.h3">Experience & Leadership</h3>
     <div class="info-list">
       
+      <div class="info-item">
+        <div class="info-header">
+          <div class="info-title" data-i18n="parc.exp0.t">AI Software Intern — OVHcloud</div>
+          <div class="info-meta" data-i18n="parc.exp0.m">2026 – Feb 2027 // France</div>
+        </div>
+        <p class="info-desc" data-i18n="parc.exp0.p">Deploy and run the internal AI stack on Kubernetes; build the AI tooling engineering teams use daily (agents, evaluation, MCP). Production infrastructure at a European cloud provider.</p>
+      </div>
+
       <div class="info-item">
         <div class="info-header">
           <div class="info-title" data-i18n="parc.exp1.t">Co-President — 42Blockchain</div>
@@ -425,6 +438,41 @@
 
     </div>
 
+    <h3 data-i18n="portpage.ovh">AI Tooling @ OVHcloud</h3>
+    <div class="info-list">
+
+      <div class="info-item">
+        <div class="info-header">
+          <div class="info-title" data-i18n="ovh.pages.title">Internal AI tools portal</div>
+          <div class="info-meta" data-i18n="ovh.pages.meta">2026 // OVHcloud · MkDocs · Python · CDS</div>
+        </div>
+        <p class="info-desc" data-i18n="ovh.pages.desc">Built from scratch the internal portal that lists the company’s AI tools: MkDocs Material, dark mode, search, per-tool tiles and a changelog tab. The changelog writes itself every week: a Python script pulls merged PRs from the Bitbucket API, an LLM drafts the summary through the OVHcloud AI Gateway, a bot opens the PR, a human reviews it, and the CI (CDS) deploys to Artifactory.</p>
+        <div class="tag-container">
+          <span class="tag">Python</span>
+          <span class="tag">MkDocs</span>
+          <span class="tag">LLM API</span>
+          <span class="tag">Bitbucket API</span>
+          <span class="tag">CDS CI/CD</span>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <div class="info-header">
+          <div class="info-title" data-i18n="ovh.bench.title">Benchmark for AI agent skills</div>
+          <div class="info-meta" data-i18n="ovh.bench.meta">2026 // OVHcloud · AI agents · Python · LLM evals</div>
+        </div>
+        <p class="info-desc" data-i18n="ovh.bench.desc">How do you know an agent skill works? Today a test campaign is done by hand, one case at a time. I ran the company’s AI coding agent headless from the CLI with a controlled model, extensions and skills, parsed its JSONL traces to prove which skills it loaded, and got the same verdicts as the manual campaign. Along the way I found the agent installing packages, downloading browsers and enabling extensions without asking, which fed the security track. Now building the benchmark itself: YAML test cases, with/without-skill runs across several models, golden sets, LLM-as-a-judge, static scan with a go/no-go. Scoped it end to end: epic, stories, architecture, pitch to management.</p>
+        <div class="tag-container">
+          <span class="tag">AI Agents</span>
+          <span class="tag">Skills (SKILL.md)</span>
+          <span class="tag">LLM Evals</span>
+          <span class="tag">Python</span>
+          <span class="tag">MCP</span>
+        </div>
+      </div>
+
+    </div>
+
     <h3 data-i18n="portpage.sys">Low-Level Systems & Infrastructure</h3>
     <div class="info-list">
 
@@ -553,20 +601,12 @@
 
   <footer>
     <div class="footer-left">© Sacha Morin</div>
-    <div class="footer-right"><span id="visit-counter">--</span> visits</div>
+    
   </footer>
 
-  <script src="config.js"></script>
+  
   <script src="i18n.js"></script>
   <script>
-    fetch(VISIT_API_URL)
-      .then(res => res.json())
-      .then(data => {
-        if(data.visits) {
-          document.getElementById('visit-counter').innerText = data.visits;
-        }
-      })
-      .catch(e => console.error('Error fetching visit count:', e));
     
     // SPA Tab Logic
     function showSection(sectionId, element) {

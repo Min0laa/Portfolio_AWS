@@ -331,14 +331,14 @@
   <!-- ══ HEADER ══ -->
   <div class="cv-header">
     <div class="cv-name">Sacha Morin</div>
-    <div class="cv-role">AI / LLM Engineer — 42 Paris · Seeking 6-Month Internship</div>
+    <div class="cv-role">AI Software Intern @ OVHcloud · 42 Paris</div>
     <div class="cv-school">Software Engineering — RNCP Level 7 in progress (equiv. Master's Bac+5)</div>
     <div class="cv-avail">
       <span class="avail-dot"></span>
-      Available Immediately — AI / ML / LLM Internship · Paris &amp; Remote
+      Available from March 2027 — Internship or first full-time role · Paris, Montréal &amp; Remote
     </div>
     <div class="cv-contact">
-      Paris, France · +33 6 36 11 34 60 · sachamorin65@gmail.com<br>
+      Lille / Paris, France · +33 6 36 11 34 60 · sachamorin65@gmail.com<br>
       <a href="https://sachamorin.fr">sachamorin.fr</a> ·
       <a href="https://linkedin.com/in/sacha-morin60">linkedin.com/in/sacha-morin60</a> ·
       <a href="https://github.com/Min0laa">github.com/Min0laa</a>
@@ -352,7 +352,7 @@
     <div>
       <div class="sec-title">Profile</div>
       <p class="profile-text">
-        Software engineer trained at <strong>42 Paris</strong> (RNCP Level 7 in progress, equiv. Master's), specialised in <strong>AI / LLM / systems</strong>. <strong>1st place</strong> at the Gemini 3 Paris Hackathon (Google DeepMind × Cerebral Valley, 2026). <strong>Top 7 worldwide finalist</strong> at the Mistral AI Worldwide Hackathon (100+ teams). <strong>$20,000+</strong> won at EthGlobal Bangkok 2024. Co-president of <strong>42Blockchain</strong> — world's largest blockchain student association (2,063 members, 30+ countries). I build end-to-end LLM pipelines, autonomous AI agents and RAG systems. Pursuing <strong>AWS Solutions Architect</strong> and <strong>AWS AI Practitioner</strong> certifications. Fluent English — 3 months London, 6 months San Diego.
+        Software engineer trained at <strong>42 Paris</strong> (RNCP Level 7 in progress, equiv. Master's), specialised in <strong>AI / LLM / systems</strong>. <strong>1st place</strong> at the Gemini 3 Paris Hackathon (Google DeepMind × Cerebral Valley, 2026). <strong>Top 7 worldwide finalist</strong> at the Mistral AI Worldwide Hackathon (100+ teams). <strong>$20,000+</strong> won at EthGlobal Bangkok 2024. Co-president of <strong>42Blockchain</strong> — world's largest blockchain student association (2,063 members, 30+ countries). Currently AI software intern at <strong>OVHcloud</strong> (internal AI tooling, agent skills, LLM evaluation); learning robotics in the evenings. Pursuing <strong>AWS Solutions Architect</strong> and <strong>AWS AI Practitioner</strong> certifications. Fluent English — 3 months London, 6 months San Diego.
       </p>
     </div>
 
@@ -389,14 +389,28 @@
 
       <div class="exp-item">
         <div class="exp-header">
+          <div class="exp-title">AI Software Intern — OVHcloud <span class="exp-title-meta">| Python, LLM APIs, AI agents, MkDocs, Bitbucket API, CDS CI/CD, Artifactory</span></div>
+          <div class="exp-right"><span class="exp-date">2026 – Feb 2027</span></div>
+        </div>
+        <div class="exp-sub">Internal AI tooling for engineering teams · agent skills · LLM evaluation</div>
+        <ul class="exp-list">
+          <li>Built from scratch the internal portal listing the company's AI tools (MkDocs Material, Python hook, blog/changelog), deployed continuously via CDS to Artifactory</li>
+          <li>Automated a weekly AI-written changelog: Python collects merged PRs via the Bitbucket API, an LLM (OVHcloud AI Gateway) drafts the summary, a bot opens a PR, a human reviews before merge</li>
+          <li>Scoped a benchmark that tests AI agent skills automatically (with/without skill, several models, pass/fail verdict): market study (NVIDIA SkillEvaluator), architecture (deterministic workflow + agent under test), epic and stories validated by management</li>
+          <li>Technical spike: ran the internal AI coding agent headless from the CLI with controlled model, extensions and skills; verified skill activation by parsing JSONL traces; reproduced manual test verdicts without a human</li>
+          <li>Diagnosed an agent behaviour drift (extension conflict) and surfaced unrequested side effects (package installs, downloads, auto-enabled extensions) for the security track</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-header">
           <div class="exp-title">sachamorin.fr — Serverless AWS Deployment <span class="exp-title-meta">| Terraform, S3, CloudFront, Lambda, DynamoDB, ACM, Route 53, IAM</span></div>
           <div class="exp-right"><span class="exp-date">2026</span></div>
         </div>
         <div class="exp-sub">Infrastructure as Code · OVH Cloud domain · <a href="https://sachamorin.fr">sachamorin.fr</a></div>
         <ul class="exp-list">
           <li>Production-grade serverless AWS stack via Terraform IaC: private S3 + CloudFront (OAC), Lambda visit counter + API Gateway + DynamoDB, ACM SSL + Route 53 apex Alias, enforced HTTPS</li>
-          <li>AWS Budgets FinOps alert at $5/month · IAM least-privilege roles · remote Terraform state in S3 · custom domain via OVH Cloud</li>
-        </ul>
+                  </ul>
       </div>
 
       <div class="exp-item">
@@ -420,7 +434,6 @@
         <div class="exp-sub">100+ teams · 36h · Paris</div>
         <ul class="exp-list">
           <li>AR code assistant running inside Meta Quest 3 — speak to the AI, watch your app build in 3D; speech-to-text via <strong>Voxtral Realtime</strong>, reasoning via <strong>Mistral Large 3</strong>, voice via ElevenLabs, AR layer via <strong>Three.js/WebXR</strong></li>
-          <li>Hand tracking, 3D file explorer, and live code preview — all in the headset</li>
         </ul>
       </div>
 
@@ -503,11 +516,11 @@
 
         <div class="skill-row">
           <span class="skill-cat">AI &amp; LLMs:</span>
-          <span class="skill-val">Python, PyTorch, FastAPI, Mistral API, Gemini, MCP Protocol, RAG, LLMs</span>
+          <span class="skill-val">Python, PyTorch, FastAPI, Mistral API, Gemini, OVHcloud AI Gateway, MCP, RAG, AI agents &amp; skills (SKILL.md), LLM evals (golden set, LLM-as-a-judge)</span>
         </div>
         <div class="skill-row">
           <span class="skill-cat">Cloud &amp; DevOps:</span>
-          <span class="skill-val">AWS Bedrock, Docker, MongoDB, Nginx, Git, PostgreSQL, MongoDB</span>
+          <span class="skill-val">AWS, Terraform, Kubernetes, Docker, CDS CI/CD, Artifactory, Nginx, Git, PostgreSQL, MongoDB</span>
         </div>
         <div class="skill-row">
           <span class="skill-cat">Systems (42 Paris):</span>
