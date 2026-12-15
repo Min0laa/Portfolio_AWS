@@ -117,7 +117,7 @@
           <div class="info-title" data-i18n="hl.bench">skill_bench — evaluation suite for AI agents</div>
           <div class="info-meta" data-i18n="hl.bench.meta">2026 // OVHcloud</div>
         </div>
-        <p class="info-desc" data-i18n="hl.bench.desc">A Python tool that tests our AI agents automatically from their execution traces. It replaced a manual campaign of about 45 minutes per skill version and runs 650+ automated tests. One line in a skill description cut wrong loads on tricky cases from 42% to 18%.</p>
+        <p class="info-desc" data-i18n="hl.bench.desc">A Python tool that tests our AI agents automatically from their execution traces. It replaced a manual campaign of about 45 minutes per skill version and is covered by 1,400+ pytest tests. One “Do not use for” line in a skill description cut wrong loads on tricky cases from 42% to 18%, and to zero with the agent.</p>
       </div>
 
       <div class="info-item">
@@ -193,7 +193,7 @@
           <div class="info-title" data-i18n="parc.exp0.t">AI Software Intern — OVHcloud</div>
           <div class="info-meta" data-i18n="parc.exp0.m">Sep 2026 – Feb 2027 // Roubaix, France</div>
         </div>
-        <p class="info-desc" data-i18n="parc.exp0.p">Internal AI tooling team, tools used by engineering teams across the company. I built skill_bench, a Python tool that tests our AI agents automatically. It replaced a manual campaign of about 45 minutes per skill version and runs 650+ automated tests. I wrote the epic, validated by management, and I'm designing the next version as a shared service. I also built the internal AI tools portal, with a weekly changelog drafted by an LLM and reviewed by a human, and I deploy internal AI services on Kubernetes with Helm and Temporal. The part I like most is when an engineer tells me they use something I built every day.</p>
+        <p class="info-desc" data-i18n="parc.exp0.p">Internal AI tooling team, tools used by engineering teams across the company. I built skill_bench, a Python tool that tests our AI agents automatically. It replaced a manual campaign of about 45 minutes per skill version and is covered by 1,400+ pytest tests. I wrote the epic, validated by management, and I'm designing the next version as a shared service. I also built the internal AI tools portal, with a weekly changelog drafted by an LLM and reviewed by a human, and I deploy internal AI services on Kubernetes with Helm and Temporal. The part I like most is when an engineer tells me they use something I built every day.</p>
       </div>
 
       <div class="info-item">
@@ -402,7 +402,7 @@
           <div class="info-title" data-i18n="ovh.bench.title">skill_bench — evaluation suite for AI agent skills</div>
           <div class="info-meta" data-i18n="ovh.bench.meta">2026 // OVHcloud · AI agents · Python · LLM evals</div>
         </div>
-        <p class="info-desc" data-i18n="ovh.bench.desc">Does an AI coding agent load the right skill for a request, and only when the request needs it? Checking that used to take a manual campaign of about 45 minutes per skill version. I ran the company's agent headless, parsed its JSONL traces to see which skill it loaded, and turned that into a Python tool with 650+ automated tests. Test sets are drafted by an LLM, traps included, then filtered by deterministic checks and reviewed by a human. A direct model call gives the same verdict as the full agent on 94% of clear-cut cases (157/167), so most cases can run cheaper. One “Do not use for” line in a skill description cut wrong loads on traps from 42% to 18% (37 cases, 1,480 calls). A prompt instruction did not fix a recurring model error, a deterministic check did. Along the way I found the agent installing packages and downloading browsers without asking, and reported it to the security team. I compared the approach with NVIDIA's SkillEvaluator and wrote the epic, validated by management.</p>
+        <p class="info-desc" data-i18n="ovh.bench.desc">Does an AI coding agent load the right skill for a request, and only when the request needs it? Checking that used to take a manual campaign of about 45 minutes per skill version. I ran the company's agent headless, parsed its JSONL traces to see which skill it loaded, and turned that into a Python tool, now covered by 1,400+ pytest tests. Test sets are drafted by an LLM, traps included, then filtered by deterministic checks and reviewed by a human. A direct model call gives the same verdict as the full agent on 94% of clear-cut cases (157/167), so most cases can run cheaper. One “Do not use for” line in a skill description cut wrong loads on traps from 42% to 18% by direct call (16 traps × 10 calls), and to zero with the agent (0/38). A prompt instruction did not stop a recurring generation error, so a deterministic check now flags it for a human to decide. Along the way I found the agent installing packages and downloading browsers without asking, and reported it to the security team. Compared with NVIDIA's SkillEvaluator on 25 skills, our traps exposed wrong loads in 35% of calls, theirs in 5%. I wrote the epic, validated by management.</p>
         <div class="tag-container">
           <span class="tag">AI Agents</span>
           <span class="tag">Skills (SKILL.md)</span>
