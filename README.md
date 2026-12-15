@@ -6,6 +6,8 @@
 
 A production-grade, fully serverless portfolio deployed on AWS — built from scratch and automated with Terraform IaC. Custom domain via OVH Cloud, HTTPS enforced via ACM + CloudFront.
 
+> **Hosting today:** since November 2026 the live site is served by GitHub Pages. The AWS stack below is how I first deployed it, provisioned end to end with Terraform; the code stays here as the infrastructure project.
+
 ---
 
 ## 🧠 Why this project

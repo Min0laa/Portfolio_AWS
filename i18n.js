@@ -141,7 +141,7 @@ const translations = {
 
     "cloud.portfolio.title": "sachamorin.fr \u2014 Serverless AWS Deployment",
     "cloud.portfolio.meta": "2026 // AWS \u00b7 Terraform \u00b7 OVH",
-    "cloud.portfolio.desc": "Full production-grade AWS deployment of this portfolio. Serverless architecture: S3 static hosting behind CloudFront CDN, Lambda visit counter, API Gateway, DynamoDB, all provisioned with Terraform IaC. Custom domain sachamorin.fr via OVH Cloud with ACM SSL and Route 53 DNS. AWS Budgets for FinOps monitoring.",
+    "cloud.portfolio.desc": "First deployment of this portfolio, fully serverless on AWS: S3 static hosting behind CloudFront CDN, Lambda visit counter, API Gateway, DynamoDB, all provisioned with Terraform IaC. Custom domain sachamorin.fr via OVH Cloud with ACM SSL and Route 53 DNS, AWS Budgets for FinOps monitoring. The site is now served by GitHub Pages; the Terraform code is on GitHub.",
     
     "sys.inc.title": "Inception",
     "sys.inc.meta": "System Administration / Docker",
@@ -309,7 +309,7 @@ const translations = {
 
     "cloud.portfolio.title": "sachamorin.fr — Déploiement Serverless AWS",
     "cloud.portfolio.meta": "2026 // AWS · Terraform · OVH",
-    "cloud.portfolio.desc": "Déploiement AWS production-grade de ce portfolio. Architecture serverless : S3 statique derrière CloudFront CDN, compteur de visites Lambda + API Gateway + DynamoDB, le tout provisionné par Terraform IaC. Domaine sachamorin.fr via OVH Cloud avec certificat SSL ACM et DNS Route 53. AWS Budgets pour le monitoring FinOps.",
+    "cloud.portfolio.desc": "Premier déploiement de ce portfolio, entièrement serverless sur AWS : S3 statique derrière CloudFront CDN, compteur de visites Lambda + API Gateway + DynamoDB, le tout provisionné par Terraform IaC. Domaine sachamorin.fr via OVH Cloud avec certificat SSL ACM et DNS Route 53, AWS Budgets pour le monitoring FinOps. Le site est aujourd'hui servi par GitHub Pages ; le code Terraform est sur GitHub.",
     
     "sys.inc.title": "Inception",
     "sys.inc.meta": "Administration Système / Docker",
