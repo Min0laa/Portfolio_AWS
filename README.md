@@ -36,8 +36,7 @@ I built this portfolio to turn AWS theory into a real, end-to-end cloud project 
 ├── index.html                  # Main SPA (bilingual EN/FR)
 ├── i18n.js                     # Translations (English / French)
 ├── styles.css                  # Design system
-├── cv_sacha_morin_ia.html      # CV page (A4, print-ready)
-├── CV_Sacha_Morin.pdf          # Generated PDF (headless Chrome)
+├── CV_Sacha_Morin.pdf          # Current CV (PDF)
 ├── config.js                   # Runtime config (API endpoint)
 ├── deploy.sh                   # One-command deploy (S3 sync + CF invalidation)
 └── infra/
