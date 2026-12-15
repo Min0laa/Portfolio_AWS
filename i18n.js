@@ -15,7 +15,7 @@ const translations = {
     "comp.role4.p": "Simulation (MuJoCo), learning and evaluation for robots.",
     "komo.title": "KOMO — Apple WWDR Build Challenge",
     "komo.meta": "2026 // 42 Paris · Live on the App Store",
-    "komo.desc": "On-device AI energy companion for iPhone and Apple Watch, built as a team. I owned the ML backend: trained a stress classifier (XGBoost) on WESAD wrist signals, then converted it to Core ML so it runs on the watch's heart rate and HRV, with a rule-based fallback. It drives the app's daily energy score. <a href=\"https://github.com/cduchinois/komo_apple_challenge_2026\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">GitHub</a>.",
+    "komo.desc": "On-device AI energy companion for iPhone, built as a team. I owned the ML backend: trained a stress classifier (XGBoost) on WESAD wrist signals, then converted it to Core ML so it runs on the watch's heart rate and HRV, with a rule-based fallback. It drives the app's daily energy score. <a href=\"https://github.com/cduchinois/komo_apple_challenge_2026\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">GitHub</a> · <a href=\"https://apps.apple.com/fr/app/komo-your-energy-companion/id6786379713\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">App Store</a>.",
     "portpage.robot": "Robotics & Simulation",
     "robot.car.title": "Line-following robot — Adeept PiCar-B",
     "robot.car.meta": "2025 // CentraleSupélec project I contributed to",
@@ -44,11 +44,11 @@ const translations = {
     // Portfolio Data
     "port.ad_super": "1st Place — Gemini 3 Paris Hackathon",
     "port.ad_super.meta": "2026 // Google DeepMind",
-    "port.ad_super.desc": "Ad-SuperSense: AI ad injection pipeline for YouTube. Won $50,000 in Gemini API credits + access to Google AIFF founders. Built with FastAPI and Gemini multimodal indexing. <a href=\"https://www.linkedin.com/posts/42paris_42paris-42beyondthecode-activity-7441881588356833280-Qgoc?utm_source=share&utm_medium=member_ios&rcm=ACoAAEtjeTgB0-I0K8rfNmNIM151WpyCHImYY3g\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">Featured by 42 Paris</a> · <a href=\"https://github.com/Min0laa/Ad-SuperSense\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">GitHub</a>.",
+    "port.ad_super.desc": "Ad-SuperSense: picks ad slots from YouTube retention peaks and scene cuts (OpenCV), then generates a native ad with Gemini image editing and Veo video. I built the backend. Won $50,000 in Gemini API credits + access to Google AIFF founders. <a href=\"https://www.linkedin.com/posts/42paris_42paris-42beyondthecode-activity-7441881588356833280-Qgoc?utm_source=share&utm_medium=member_ios&rcm=ACoAAEtjeTgB0-I0K8rfNmNIM151WpyCHImYY3g\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">Featured by 42 Paris</a> · <a href=\"https://github.com/Min0laa/Ad-SuperSense\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">GitHub</a>.",
     
     "port.mistral": "Top 7 Worldwide — Mistral AI Hackathon",
     "port.mistral.meta": "2026 // Mistral",
-    "port.mistral.desc": "Vibe AR: Voice-controlled AR code assistant running directly inside a Meta Quest 3. Built with Mistral Large 3, Voxtral, and Three.js/WebXR. Finalist among 100+ global teams.",
+    "port.mistral.desc": "Vibe AR: Voice-controlled AR code assistant running directly inside a Meta Quest 3. Built with Mistral Large 3, Voxtral, and Three.js/WebXR. Finalist among 100+ global teams. My part: WebXR hand interactions (pinch and ray grab, pointing gesture, palm menu) and the 3D file explorer. <a href=\"https://github.com/ethux/Vibe-AR\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">GitHub</a>.",
     
     "port.mcp": "Mistral AI × MCP Hackathon",
     "port.mcp.meta": "2025 // MCP Protocol",
@@ -182,7 +182,7 @@ const translations = {
     "comp.role4.p": "Simulation (MuJoCo), apprentissage et évaluation pour les robots.",
     "komo.title": "KOMO — Apple WWDR Build Challenge",
     "komo.meta": "2026 // 42 Paris · En ligne sur l'App Store",
-    "komo.desc": "Compagnon d'énergie IA embarqué pour iPhone et Apple Watch, construit en équipe. J'ai pris en charge le backend ML : entraînement d'un classifieur de stress (XGBoost) sur les signaux de poignet du jeu de données WESAD, puis conversion en Core ML pour qu'il tourne sur la fréquence cardiaque et la VFC de la montre, avec un repli à base de règles. Il calcule le score d'énergie quotidien de l'app. <a href=\"https://github.com/cduchinois/komo_apple_challenge_2026\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">GitHub</a>.",
+    "komo.desc": "Compagnon d'énergie IA embarqué pour iPhone, construit en équipe. J'ai pris en charge le backend ML : entraînement d'un classifieur de stress (XGBoost) sur les signaux de poignet du jeu de données WESAD, puis conversion en Core ML pour qu'il tourne sur la fréquence cardiaque et la VFC de la montre, avec un repli à base de règles. Il calcule le score d'énergie quotidien de l'app. <a href=\"https://github.com/cduchinois/komo_apple_challenge_2026\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">GitHub</a> · <a href=\"https://apps.apple.com/fr/app/komo-your-energy-companion/id6786379713\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">App Store</a>.",
     "portpage.robot": "Robotique & simulation",
     "robot.car.title": "Robot suiveur de ligne — Adeept PiCar-B",
     "robot.car.meta": "2025 // Projet CentraleSupélec auquel j'ai contribué",
@@ -211,11 +211,11 @@ const translations = {
     // Portfolio Data
     "port.ad_super": "1ère Place — Hackathon Gemini 3 Paris",
     "port.ad_super.meta": "2026 // Google DeepMind",
-    "port.ad_super.desc": "Ad-SuperSense : Pipeline IA d'injection publicitaire intelligente sur YouTube. 50 000$ de crédits API Gemini remportés + one-on-one avec les fondateurs Google AIFF. Construit avec FastAPI et indexation multimodale Gemini. <a href=\"https://www.linkedin.com/posts/42paris_42paris-42beyondthecode-activity-7441881588356833280-Qgoc?utm_source=share&utm_medium=member_ios&rcm=ACoAAEtjeTgB0-I0K8rfNmNIM151WpyCHImYY3g\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">Mis en avant par 42 Paris</a> · <a href=\"https://github.com/Min0laa/Ad-SuperSense\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">GitHub</a>.",
+    "port.ad_super.desc": "Ad-SuperSense : repère les emplacements de pub à partir des pics de rétention YouTube et des changements de plan (OpenCV), puis génère une pub intégrée avec Gemini (image) et Veo (vidéo). J'ai construit le backend. 50 000 $ de crédits API Gemini remportés + one-on-one avec les fondateurs Google AIFF. <a href=\"https://www.linkedin.com/posts/42paris_42paris-42beyondthecode-activity-7441881588356833280-Qgoc?utm_source=share&utm_medium=member_ios&rcm=ACoAAEtjeTgB0-I0K8rfNmNIM151WpyCHImYY3g\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">Mis en avant par 42 Paris</a> · <a href=\"https://github.com/Min0laa/Ad-SuperSense\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">GitHub</a>.",
     
     "port.mistral": "Top 7 Mondial — Hackathon Mistral AI",
     "port.mistral.meta": "2026 // Mistral",
-    "port.mistral.desc": "Vibe AR : Assistant code AR contrôlé vocalement tournant dans le Meta Quest 3. Construit avec Mistral Large 3, Voxtral, et Three.js/WebXR. Finaliste mondial parmi +100 équipes.",
+    "port.mistral.desc": "Vibe AR : Assistant code AR contrôlé vocalement tournant dans le Meta Quest 3. Construit avec Mistral Large 3, Voxtral, et Three.js/WebXR. Finaliste mondial parmi +100 équipes. Ma part : les interactions à la main en WebXR (saisie par pincement et par rayon, geste de pointage, menu de paume) et l'explorateur de fichiers 3D. <a href=\"https://github.com/ethux/Vibe-AR\" target=\"_blank\" style=\"text-decoration:underline; font-weight:600;\">GitHub</a>.",
     
     "port.mcp": "Hackathon Mistral AI × MCP",
     "port.mcp.meta": "2025 // Protocol MCP",
